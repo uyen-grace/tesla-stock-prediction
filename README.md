@@ -87,7 +87,7 @@ The dataset contains data for 5 years from 16.11.2026 backwards:
 | `tsla_close` | Tesla (`TSLA`) |
 | `oil_close` | WTI crud
 | `lit_close` | Lithium & Battery ETF (`LIT`) |
-| `nasdaq_close` | Nasda
+| `nasdaq_close` | Nasdaq
 
 > **Note:** You only need to run this once. If the file already exists, the notebook will **not** overwrite it, so everyone works with the same data.
 
